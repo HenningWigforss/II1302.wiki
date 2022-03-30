@@ -1,3 +1,3 @@
-Welcome to the Morse Mate wiki!
+# Welcome to the Morse Mate wiki!
 
-# Overview of Mars Mate idea
+### Overview of Mars Mate idea
