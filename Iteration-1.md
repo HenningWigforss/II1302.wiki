@@ -8,7 +8,7 @@ The purpose of the first iteration is to generate an idea for the project.
 - [ ] Use Case Model 
 - [ ] Konceptmodell för systemets arkitektur
 - [ ] Arbetstavla
-- [ ] Gruppen och [roller/ansvar]()
+- [ ] Gruppen och [roller/ansvar](https://github.com/HenningWigforss/II1302/wiki/Project-group-14)
 - [ ] GitHub
 
 
