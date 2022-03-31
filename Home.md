@@ -6,7 +6,7 @@ A user send a message through the Cloud to a Morse device via PC. When the messa
 * [Design](https://github.com/HenningWigforss/II1302/wiki/Design)
 * [Architecture](https://github.com/HenningWigforss/II1302/wiki/Architecture)
 * [Vision](https://github.com/HenningWigforss/II1302/wiki/Vision)
-* [Test plan]()
+* [Test plan](https://github.com/HenningWigforss/II1302/wiki/Test-plan)
 * [Krav](https://github.com/HenningWigforss/II1302/wiki/Use-case)
 
 # Tools
