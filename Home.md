@@ -7,7 +7,7 @@ A user send a message through the Cloud to a Morse device via PC. When the messa
 * [Architecture](https://github.com/HenningWigforss/II1302/wiki/Architecture)
 * [Vision](https://github.com/HenningWigforss/II1302/wiki/Vision)
 * [Test plan](https://github.com/HenningWigforss/II1302/wiki/Test-plan)
-* [Krav](https://github.com/HenningWigforss/II1302/wiki/Use-case)
+* [Krav](https://github.com/HenningWigforss/II1302/wiki/Krav)
 
 # Tools
 * [Lucidchart](https://lucid.app/lucidchart/64f67880-3b58-4cc0-8402-8d11b23eb422/edit?invitationId=inv_e29ef69f-18d6-4676-817f-608af1239330&page=1Th4pXX2EG_t#)
