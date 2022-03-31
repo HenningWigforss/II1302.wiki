@@ -5,5 +5,6 @@ Understand course structure, group division, reading of basics, basics project p
 # Goal
 The purpose of the first iteration is to generate an idea for the project.The plan consists of several parts, vision,use Case Model,concept model for the system's architecture and work board for the [project](https://canvas.kth.se/courses/31166/pages/iterationsplanering-1-21-slash-3-1-slash-4?module_item_id=395120).     
 
+### [Presentation](https://docs.google.com/presentation/d/1mT4Le4zhxM4_A_K7nExYTsE2VyBmVd6h/edit?usp=sharing&ouid=108528537715065654306&rtpof=true&sd=true)
 
 
