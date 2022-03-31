@@ -6,6 +6,9 @@
 - [x] [Arbetstavla](https://lucid.app/lucidchart/64f67880-3b58-4cc0-8402-8d11b23eb422/edit?invitationId=inv_e29ef69f-18d6-4676-817f-608af1239330&page=1Th4pXX2EG_t#)
 - [x] Gruppen och [roller/ansvar](https://github.com/HenningWigforss/II1302/wiki/Project-group-14)
 - [x] [GitHub](https://github.com/HenningWigforss/II1302)
+- [x] Cloud
+- [x] Projektdefinitionen
+- [x] Arbetstider
 
 ### Use case diagram
 <p align="center"> 
