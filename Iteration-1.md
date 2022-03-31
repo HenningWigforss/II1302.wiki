@@ -5,10 +5,10 @@ Understand course structure, group division, reading of basics, basics project p
 # Goal
 The purpose of the first iteration is to generate an idea for the project.
 - [ ] Visionsdokument
-- [ ] Use Case Model 
-- [ ] Konceptmodell för systemets arkitektur
-- [ ] Arbetstavla
-- [ ] Gruppen och [roller/ansvar](https://github.com/HenningWigforss/II1302/wiki/Project-group-14)
-- [ ] GitHub
+- [x] Use Case Model 
+- [x] Konceptmodell för systemets arkitektur
+- [x] [Arbetstavla]()
+- [x] Gruppen och [roller/ansvar](https://github.com/HenningWigforss/II1302/wiki/Project-group-14)
+- [x] [GitHub]()
 
 
