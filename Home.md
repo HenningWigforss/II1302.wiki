@@ -1,11 +1,21 @@
 # Welcome to the Morse Mate wiki!
-A user send a message through the Cloud to a Morse device via PC. When the message is sent to the server, it should send a message to Morse device and request a verification that the recipient should do again to receive the message.
+A user send a message through the Cloud to a Morse device via PC. When the message is sent to the server, it should send a message to Morse device and request a verification that the recipient should do again to receive the message. You can read [more](https://github.com/HenningWigforss/II1302)
 
-# You can read more about our project here:
-* You can see more detail here about the project [Design](https://github.com/HenningWigforss/II1302/wiki/Design)
-* You can see more detail here about the project [Konceptmodell](https://github.com/HenningWigforss/II1302/wiki/Konceptmodell)
-* You can see more detail here about the project [Use case diagram](https://github.com/HenningWigforss/II1302/wiki/Use-case)
+# You can read more about our project overview:
+* [Project Definition]()
+* [Design](https://github.com/HenningWigforss/II1302/wiki/Design)
+* [Architecture](https://github.com/HenningWigforss/II1302/wiki/Konceptmodell)
+* [Vision]()
+* [Test plan]()
+* [Krav](https://github.com/HenningWigforss/II1302/wiki/Use-case)
 
-
+# Tools
+* [Lucidchart](https://lucid.app/lucidchart/64f67880-3b58-4cc0-8402-8d11b23eb422/edit?invitationId=inv_e29ef69f-18d6-4676-817f-608af1239330&page=1Th4pXX2EG_t#)
+* [Google Drive](https://drive.google.com/drive/u/1/folders/1ZuH4x2RRcXhoRREqxP7HiG4js4jiBwkc)
+* [Discord](https://discord.gg/ey3ZhEeU)
   
-
+# Iterations
+* [Iteration 1]()
+* [Iteration 2]()
+* [Iteration 3]()
+* [Iteration 4]()
