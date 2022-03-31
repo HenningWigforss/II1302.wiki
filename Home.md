@@ -4,7 +4,7 @@ A user send a message through the Cloud to a Morse device via PC. When the messa
 # You can read more about our project overview:
 * [Project Definition](https://github.com/HenningWigforss/II1302/wiki/Project-Definition)
 * [Design](https://github.com/HenningWigforss/II1302/wiki/Design)
-* [Architecture](https://github.com/HenningWigforss/II1302/wiki/Konceptmodell)
+* [Architecture](https://github.com/HenningWigforss/II1302/wiki/Architecture)
 * [Vision]()
 * [Test plan]()
 * [Krav](https://github.com/HenningWigforss/II1302/wiki/Use-case)
