@@ -1,4 +1,4 @@
-# Krav
+# Mål
 
 - [ ] Vision Document
 - [x] Use Case Model 
