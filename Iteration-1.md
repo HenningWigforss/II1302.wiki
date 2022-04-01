@@ -8,3 +8,14 @@ The purpose of the first iteration is to generate an idea for the project.The pl
 ### [Presentation](https://docs.google.com/presentation/d/1mT4Le4zhxM4_A_K7nExYTsE2VyBmVd6h/edit?usp=sharing&ouid=108528537715065654306&rtpof=true&sd=true)
 
 
+# Mål
+
+- [ ] Vision Document
+- [x] Use Case Model 
+- [x] Concept model for the system's [architecture](https://github.com/HenningWigforss/II1302/wiki/Architecture)
+- [x] [Work board](https://lucid.app/lucidchart/64f67880-3b58-4cc0-8402-8d11b23eb422/edit?invitationId=inv_e29ef69f-18d6-4676-817f-608af1239330&page=1Th4pXX2EG_t#)
+- [x] The group and [roles / responsibilities](https://github.com/HenningWigforss/II1302/wiki/Project-group-14)
+- [x] [GitHub](https://github.com/HenningWigforss/II1302)
+- [x] Cloud
+- [x] The project definition
+- [x] Working hours
