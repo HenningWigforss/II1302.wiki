@@ -1,4 +1,4 @@
-# Kravd
+# Krav
 
 - [ ] Vision Document
 - [x] Use Case Model 
