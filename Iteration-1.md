@@ -8,7 +8,7 @@ The purpose of the first iteration is to generate an idea for the project.The pl
 ### [Presentation](https://docs.google.com/presentation/d/1mT4Le4zhxM4_A_K7nExYTsE2VyBmVd6h/edit?usp=sharing&ouid=108528537715065654306&rtpof=true&sd=true)
 
 
-# Mål
+# Goal
 
 - [ ] Vision Document
 - [x] Use Case Model 
