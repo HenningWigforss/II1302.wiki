@@ -1,6 +1,8 @@
 # Welcome to the Morse Mate wiki!
 A user send a message through the Cloud to a Morse device via PC. When the message is sent to the server, it should send a message to Morse device and request a verification that the recipient should do again to receive the message. You can read [more](https://github.com/HenningWigforss/II1302)
 
+# Git strategy:
+
 # You can read more about our project overview:
 * [Project Definition](https://github.com/HenningWigforss/II1302/wiki/Project-Definition)
 * [Design](https://github.com/HenningWigforss/II1302/wiki/Design)
