@@ -14,7 +14,7 @@ Mätning av var projektet befinner sig, ALPHA-states införs ( mer teori, Abstra
 - [x] dokumentation på wiki
 - [ ] Start coding and commit to Github
 - [ ] Enkel testning införs
-- [ ] Presentation 2 & Sprint-demo 3
+- [ ] Presentation 3 & Sprint-demo 3
 
 
 ### Gruppschema för presentation/demo Session 1: Sal C
