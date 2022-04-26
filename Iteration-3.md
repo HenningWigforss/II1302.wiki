@@ -10,6 +10,7 @@ Projektrapporten påbörjad.
 Mätning av var projektet befinner sig, ALPHA-states införs ( mer teori, Abstract Level Progress Health Attribute) [project](https://canvas.kth.se/courses/31166/pages/iterationsplanering-2-4-slash-4-14-slash-4?module_item_id=395123).     
 
 - [ ] Första version av hemsidan 
+- [ ] Burn down 
 - [x] Canvas groupp14 hemsida
 - [x] dokumentation på wiki
 - [ ] Start coding and commit to Github
