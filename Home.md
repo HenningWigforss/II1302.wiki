@@ -1,5 +1,6 @@
 # Welcome to the Morse Mate wiki!
-[Morse Mate web page] (https://morsemate.firebaseapp.com/)
+[Morse Mate web page](https://morsemate.firebaseapp.com/)
+
 A user send a message through the Cloud to a Morse device via PC. When the message is sent to the server, it should send a message to Morse device and request a verification that the recipient should do again to receive the message. You can read [more](https://github.com/HenningWigforss/II1302)
 
 # [Git strategy](https://github.com/HenningWigforss/II1302/wiki/Git-strategy#how-we-will-work)
