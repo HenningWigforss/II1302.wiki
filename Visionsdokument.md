@@ -1,0 +1,1 @@
+# [Visionsdokument](https://docs.google.com/document/d/1H2tPzNEkjr81nevVHxO9vYgBAGIcEsxia_NbbxRsz5M/edit#)
