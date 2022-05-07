@@ -1,3 +1,3 @@
 ## Test plan
 <p align="center"> 
-<a > <img src="https://lucid.app/lucidchart/64f67880-3b58-4cc0-8402-8d11b23eb422/edit?invitationId=inv_e29ef69f-18d6-4676-817f-608af1239330&page=XdDc7xgZVdiY#" alt="design" width="900" height="500"/> </a> </p>
+<a > <img src="https://github.com/HenningWigforss/II1302/blob/main/icons/Ska%CC%88rmavbild%202022-05-07%20kl.%2023.09.23.png" alt="design" width="900" height="500"/> </a> </p>
