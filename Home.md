@@ -9,7 +9,7 @@ A user send a message through the Cloud to a Morse device via PC. When the messa
 * [Project Definition](https://github.com/HenningWigforss/II1302/wiki/Project-Definition)
 * [Design](https://github.com/HenningWigforss/II1302/wiki/Design)
 * [Architecture](https://github.com/HenningWigforss/II1302/wiki/Architecture)
-* [Vision](https://docs.google.com/document/d/1H2tPzNEkjr81nevVHxO9vYgBAGIcEsxia_NbbxRsz5M/edit#)
+* [Vision](https://github.com/HenningWigforss/II1302/wiki/Visionsdokument)
 * [Test plan](https://github.com/HenningWigforss/II1302/wiki/Test-plan)
 * [Krav](https://github.com/HenningWigforss/II1302/wiki/Krav)
 
