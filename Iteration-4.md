@@ -3,6 +3,17 @@ Grupperna planerar att få produkt är klart.
 Test skall göras i slutet av iterationen.
 
 # Goal
+Projektgruppen ska göra projekten klart.  
+
+- [x] Klart med hemsidan 
+- [x] Canvas groupp14 hemsida
+- [x] dokumentation på wiki
+- [x] Coding and commit to Github
+- [x] Testning hela projekten
+- [x] Presentation 4 & Sprint-demo 4 GSC + retrospective
+
+
+
 
    
 # Gruppschema för presentation/demo
