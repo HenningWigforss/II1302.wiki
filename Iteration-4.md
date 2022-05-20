@@ -1,6 +1,6 @@
 # Purpose
-Grupperna planerar att få en första produkt-prototyp på plats.
-Visa produktägaren att det finns en första teknisk lösning på plats. Test skall göras i slutet av iterationen.
+Grupperna planerar att få produkt är klart.
+Test skall göras i slutet av iterationen.
 
 # Goal
 
